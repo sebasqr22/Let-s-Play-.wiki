@@ -5,3 +5,6 @@ Completamente ligados a la interfaz, controlan la generación, posicionamiento, 
 Corresponden a los que llevan a cabo, permiten o intervienen en el movimiento del balón por el campo de juego. Cuando un jugador tiene el balón, la dirección del tiro definida por el jugador, depende de la dirección que se le dé con el mouse. Para esto, el algoritmo mantiene un seguimiento del movimiento y coordenadas del mouse, pues se plantea un sistema de coordenadas cartesianas con el origen justo desde donde se realizará el disparo, por consiguiente, dependiendo de donde se encuentre el mouse, se le aplicará una rotación a la imagen que corresponde a la flecha de dirección, donde la dirección de la bola depende de la rotación anteriormente mencionada. Por otra parte, al ponerse en movimiento, el origen de las coordenadas cartesianas corresponderá al centro del balón durante  todo el movimiento, de esta forma es posible saber hacia qué "cuadrante" cartesiano se está movimiento, esto para poder tener poder saber el cambio que hay que aplicar a las coordenadas del balón. 
 
 ## PathFinding A*
+
+
+[<-- MENU](https://github.com/sebasqr22/Let-s-Play-/wiki)
