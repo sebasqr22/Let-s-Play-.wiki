@@ -1,1 +1,5 @@
-algoritmos desarrollados
+## Algoritmos de generación de figuras y posicionameiento.
+Completamente ligados a la interfaz, controlan la generación, posicionamiento, escala y texturas de cada uno de los jugadores, los cuales son representados mediante círculos en una matriz de cuadrados generada de la misma manera. De forma iterativa, se recorre cada uno de los arrays de figuras para ir asignando cada uno de los parámetros o atributos a cada jugador o casilla, utilizando su propia clase para acceder a ellos. En el caso del posicionamiento de los jugadores, estos son distribuidos aleatoriamente por la cancha, tomando en cuenta que se colocan equitativamente a ambos lados de la misma, esto es posible mediante un contador que precisamente lleva la cuenta de cuantos jugadores se han distribuido en cada lado. EL posicionamiento toma en cuenta el equipo al que ha sido asignado cada circulo (jugador), para tener un control distributivo de los jugadores. 
+
+## 
+Completamente ligados a la interfaz, controlan la generación, posicionamiento, escala y texturas de cada uno de los jugadores, los cuales son representados mediante círculos en una matriz de cuadrados generada de la misma manera. De forma iterativa, se van asignando cada uno de los parámetros o atributos a cada jugador, utilizando su propia clase para acceder a ellos.
