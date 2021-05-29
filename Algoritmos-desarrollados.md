@@ -8,3 +8,5 @@ Por otra parte, al ponerse en movimiento, el origen de las coordenadas cartesian
 
 ## Algoritmos de comunicación
 La comunicación entre el Cliente y el Servidor está controlada por un flujo de mensajes de "envío y recibo", es decir, mediante una variable se controla por turnos la comunicación entre ambos, siendo que si uno de los dos envía, ahora deberá esperar recibir por parte del otro y entonces, dependiendo del mensaje realizará una acción específica.
+
+## PathFinding A*
