@@ -10,3 +10,4 @@ Por otra parte, al ponerse en movimiento, el origen de las coordenadas cartesian
 La comunicación entre el Cliente y el Servidor está controlada por un flujo de mensajes de "envío y recibo", es decir, mediante una variable se controla por turnos la comunicación entre ambos, siendo que si uno de los dos envía, ahora deberá esperar recibir por parte del otro y entonces, dependiendo del mensaje realizará una acción específica.
 
 ## PathFinding A*
+Para este algoritmo se utilizó la clase matriz y la subclase cuadro. El cálculo consiste en encontrar la ruta más corta hasta un punto x. Se tomará como referencia el cuadro en el que se encuentre la pelota. Se calcula 
